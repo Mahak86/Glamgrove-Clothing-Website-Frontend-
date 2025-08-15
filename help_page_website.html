@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help - Clothing Website</title>
+    <style>
+     <!--  body {
+            font-family: Arial, sans-serif;
+            background-color: #FFF5EE;
+            margin: 0;
+            padding: 20px;
+			}-->
+			body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: url('file:///C:/Users/HP/Downloads/pexels-maria-orlova-4969982.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+		.help-container {
+            
+            padding: 20px;
+            border-radius: 8px;
+            
+        }	
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+		input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+        }
+		 button {
+            background-color: #4caf50;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+		.fullscreen-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Maintain aspect ratio while covering the entire container */
+        }
+		
+    </style>
+	
+</head>
+<body>
+    <div class="help-container">
+        <h1>Help Center</h1>
+
+        <h2>Frequently Asked Questions (FAQs)</h2>
+        <p><strong>Q: How can I track my order?</strong><br>
+        A: You can track your order by logging into your account and checking the order status. Alternatively, you can use the order tracking feature on our website.</p>
+
+        <p><strong>Q: What is your return policy?</strong><br>
+        A: Please refer to our <a href="#return-policy">Return Policy</a> section for detailed information on our return process.</p>
+
+        <h2 id="return-policy">Return Policy</h2>
+        <p>Our return policy allows you to return items within 30 days of purchase. Items must be in their original condition with tags attached. For more details, please visit our <a href="#help">Help Center</a>.</p>
+
+        <h2>Contact Information</h2>
+        <p>If you need further assistance, you can reach our customer support team via email at <a href="mailto:support@example.com">support@example.com</a> or by phone at +1 (123) 456-7890.</p>
+
+        <h2>Feedback Form</h2>
+        <form>
+            <label for="feedback">Your Feedback:</label>
+            <textarea id="feedback" name="feedback" rows="4" placeholder="Enter your feedback here..." required></textarea>
+
+            <label for="email">Your Email (optional):</label>
+            <input type="email" id="email" name="email" placeholder="example@example.com">
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Bag - Clothing Website</title>
+    <style>
+		body {
+    font-family: Arial, sans-serif;
+    background: url('file:///C:/Users/HP/Downloads/pexels-terje-sollie-313707.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+}
+
+        .shopping-bag {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .total {
+            text-align: right;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .checkout-btn {
+            background-color: #4caf50;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .checkout-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="shopping-bag">
+        <h2>Your Shopping Bag</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td>Product A</td>
+                    <td>₹7,999.00</td>
+                    <td>2</td>
+                    <td>₹15,998.00</td>
+                </tr>
+                <tr>
+                    <td>Product B</td>
+                    <td>₹28,499.00</td>
+                    <td>1</td>
+                    <td>₹28,499.00</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="total">
+            <strong>Total: ₹44,497.00</strong>
+        </div>
+
+        <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+    </div>
+	<script>
+	function checkout() {
+            alert('Redirecting to checkout page. (This is a dummy action)');
+            // Add actual logic for redirecting to the checkout page or handling the checkout process.
+        }
+		</script>  
+</body>
+</html>

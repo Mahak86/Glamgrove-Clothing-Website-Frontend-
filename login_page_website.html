@@ -1,0 +1,47 @@
+<HTML>
+<head>
+<title> Login page</title>
+<style>
+#myVideo {
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1;
+}
+
+h1 {
+            font-size: 4em;
+            margin-bottom: 20px;
+            color: black; 
+        }
+</style>
+  
+</head>
+<body>
+<video autoplay muted loop id="myVideo">
+	<source src="C:\Users\HP\Downloads\pexels-ron-lach-7301429 (Original).mp4">
+	</video>
+ <div class="login-container">
+        <h1>Login here:</h1>
+        <form class="login-form">
+		<label for="name"><B><h2>Name:</h2></B></label>
+       
+            <input type="text" name="username" placeholder="Username" required><br><br>
+			<label for="password"><B><h2>Password:</h2></B></label>
+            <input type="password" name="password" placeholder="Password" required>
+			<br><br>
+			<label for="Email"><B><h2>Email:</h2></label>
+			<input type="Email" name="Email" placeholder="Email" required>
+			<br><BR>
+            <button type="submit"><b>Login</b></button>
+        <br><BR>
+		<p><B><h3> Have you forgotten your password ?</h3> </B></p>
+            <button type="Reset"><b>Reset</b></button>
+		
+		</form>
+    </div>
+</body>
+</HTML>
